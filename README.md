@@ -1962,6 +1962,8 @@ Les points forts du livre
 
 **Philosophe** : (1121 proverbes).   
 **Poète** : (75 poèmes codés + 59 holorimes), (dont <ins>21 inventions de type de poèmes</ins>, 1 hymne), <ins>grands thèmes de la nature</ins>, <ins>vie humaine et 5 pays</ins>, <ins>12 devises poétiques</ins>, <ins>5 records du monde</ins>.   
+**Musicien** : 8 musiques : synthétiseur, piano, violon.  
+Je peux faire les notes de la flûte avec mes deux mains mais non qualitatif pour la musique, le reste à  venir.  
 **Photographe** (art naturel) : photos nature et de glaces,  inventeur des nuages de bulles de glaces…  
 **Paréidologue** : 90 paréidolies en 10 photos : record du monde de 18 et 60 paréidolies dans la glace, 84 paréidolies en 3 minutes, 2 dragons symbolisant les 2 S du dragon donnent naissance au 3ème petit dragon.  
 **Paysagiste** : (<ins>recette du meilleur jardin en poème</ins>, <ins>inventeur du nuage à bulles de glaces</ins>, jardinier et amélioration de la nature).  
@@ -1984,7 +1986,6 @@ Il faut faire pousser de la nourriture et garder l’aspect sauvage.
 **Calligraphe** : Meili Sen Song calligraphie.  
 **Vidéaste** : auto filmé et montages vidéo (poème, philosophie et quiz proverbes avec voix IA, art martial bâtons, paréidolies).
 **Imitateur** : quelques mammifères (chat, chien) et oiseaux (chouette hulotte), j’ai attiré un coucou et une tourterelle turque (en faisant avec mes 2 mains) comme ça.  
-**Musicien** : Je peux faire les notes de la flûte avec mes deux mains mais non qualitatif pour la musique, le reste à  venir.  
 **Chanteur** : A venir.  
 **Cuisinier** : Recette des pâtes universelles Meili  
 **Encyclopédiste** : en regroupant tous mes savoirs et arts.  
